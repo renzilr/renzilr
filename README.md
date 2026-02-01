@@ -102,9 +102,9 @@ Currently focused on:
 
 ## 📊 GitHub Stats
 
-![Renzil's GitHub stats](https://github-readme-stats.vercel.app/api?username=rien-zi&show_icons=true&theme=tokyonight&hide_border=true)
+![Renzil's GitHub stats](https://github-readme-stats.vercel.app/api?username=renzilr&show_icons=true&theme=tokyonight&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rien-zi&layout=compact&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=renzilr&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -117,7 +117,7 @@ Currently focused on:
 ---
 
 ## 👀 Profile Views
-![Profile Views](https://komarev.com/ghpvc/?username=rien-zi&color=blueviolet&style=flat)
+![Profile Views](https://komarev.com/ghpvc/?username=renzilr&color=blueviolet&style=flat)
 
 ---
 
